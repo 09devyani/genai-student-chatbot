@@ -51,8 +51,4 @@ npm install
 npm start
 ```
 
-_Update these commands to match your project._
 
-## 📸 Screenshots
-
-_Add chatbot screenshots here._
